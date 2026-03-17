@@ -1,4 +1,5 @@
 import FeedbackList from "../Components/FeedbackList";
+import FeedbackModel from "../Components/FeedbackModel";
 import Sidebar from "../Components/Sidebar";
 
 export default function HomePage() {
@@ -23,8 +24,10 @@ export default function HomePage() {
             <button className="bg-purple-600 hover:bg-purple-700 text-white py-2 px-4 rounded-lg font-semibold text-sm transition-all whitespace-normal">+ Add Feeedback</button>
           </div>
           <FeedbackList/>
+          
         </div>
       </div>
+      <FeedbackModel/>
     </div>
   );
 }
