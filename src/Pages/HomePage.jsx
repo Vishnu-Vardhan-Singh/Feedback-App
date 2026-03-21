@@ -27,7 +27,7 @@ export default function HomePage() {
           
         </div>
       </div>
-      <FeedbackModel/>
+      {/* <FeedbackModel/> */}
     </div>
   );
 }
