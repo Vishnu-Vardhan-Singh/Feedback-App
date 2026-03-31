@@ -1,7 +1,4 @@
 import { NavLink, Outlet } from "react-router";
-import DetailPage from "./Pages/DetailPage";
-import HomePage from "./Pages/HomePage";
-import RoadmapPage from "./Pages/RoadmapPage";
 
 export default function App() {
   return (
